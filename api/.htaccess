@@ -1,0 +1,9 @@
+RewriteEngine On
+RewriteBase /api/
+
+# Allow direct access to existing files
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Route all requests inside this folder to index.php
+RewriteRule ^(.*)$ index.php [L,QSA]

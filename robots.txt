@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qureshijobhunter.online/sitemap.xml
